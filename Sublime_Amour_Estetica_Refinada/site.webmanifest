@@ -1,0 +1,10 @@
+{
+  "name": "Sublime Amour by Ana",
+  "short_name": "Sublime Amour",
+  "lang": "pt-PT",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF8FA",
+  "theme_color": "#E83E8C",
+  "icons": []
+}

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Personalize uma peça Sublime Amour com nome, cor, tema e imagem escolhida.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+  <title>Personalizar | Sublime Amour by Ana</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/config.js"></script>
+  <script defer src="assets/js/products.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+<div class="announcement">Envie a sua ideia · JPG, PNG ou WebP até 10 MB</div>
+
+<header class="site-header">
+  <div class="container header-tools">
+    <button class="menu-trigger" type="button" data-open="#menuDrawer" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    <a class="back-link" href="index.html#colecao">Voltar à loja</a>
+    <a class="brand" href="index.html" aria-label="Sublime Amour by Ana — início"><img src="assets/images/brand/logo-sublime-amour-transparente.png" alt="Sublime Amour by Ana"></a>
+    <div class="header-actions"><a aria-label="Instagram" class="header-icon-link" href="https://www.instagram.com/sublimeamour.byana/" rel="noopener"><i aria-hidden="true" class="fa-brands fa-instagram"></i></a><a aria-label="WhatsApp" class="header-icon-link" href="https://wa.me/351939853121"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i></a><button aria-label="Abrir carrinho" class="cart-link header-icon-link" type="button" data-open="#cartDrawer"><i aria-hidden="true" class="fa-solid fa-bag-shopping"></i><span id="cartCount" class="count">0</span></button></div>
+  </div>
+  <nav class="shop-nav" aria-label="Navegação principal"><div class="container"><a class="nav-highlight" href="index.html#colecao">Regresso às aulas</a><a href="index.html#colecoes">Coleções</a><a href="index.html#personalizacao">Personalização</a><a href="index.html#faq">Ajuda</a></div></nav>
+</header>
+
+<main id="conteudo">
+  <nav class="container breadcrumbs" aria-label="Breadcrumb" itemscope itemtype="https://schema.org/BreadcrumbList">
+    <a href="index.html" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><span itemprop="name">Início</span><meta itemprop="position" content="1"></a>
+    <span>/</span>
+    <a href="index.html#colecao" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><span itemprop="name">Coleção</span><meta itemprop="position" content="2"></a>
+    <span>/</span>
+    <strong id="breadcrumbProduct" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><span itemprop="name">Personalizar</span><meta itemprop="position" content="3"></strong>
+  </nav>
+
+  <section class="product-page">
+    <div id="productRoot" class="container product-layout" itemscope itemtype="https://schema.org/Product">
+      <div class="product-gallery">
+        <img id="mainImage" class="gallery-main" itemprop="image" src="" alt="">
+        <div id="thumbs" class="thumbs" aria-label="Galeria de exemplos"></div>
+        <p class="notice">As fotografias servem de referência. A sua peça será preparada com o nome, tema e imagem que indicar.</p>
+      </div>
+
+      <aside class="product-info" aria-label="Informações do produto">
+        <p class="eyebrow">Pedido personalizado</p>
+        <h1 id="productName" class="product-title" itemprop="name"></h1>
+        <div itemprop="offers" itemscope itemtype="https://schema.org/Offer"><meta itemprop="priceCurrency" content="EUR"><meta id="productPriceMeta" itemprop="price" content=""><div id="productPrice" class="product-price"></div></div>
+        <p id="productSummary" class="product-summary" itemprop="description">Escolha o modelo, indique a informação essencial e envie uma referência para a Ana preparar a proposta.</p>
+
+        <form id="productForm" class="product-form-card" novalidate>
+          <div class="form-group">
+            <label>Cor</label>
+            <div id="colorSwatches" class="swatches" role="group" aria-label="Escolha a cor"></div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="childName">Nome a aplicar</label>
+              <input id="childName" class="field" maxlength="40" autocomplete="off" placeholder="Ex.: Inês" required>
+              <div id="nameError" class="error"></div>
+            </div>
+            <div class="form-group">
+              <label for="quantity">Quantidade</label>
+              <input id="quantity" class="field" type="number" min="1" max="20" value="1" inputmode="numeric" required>
+              <div id="quantityError" class="error"></div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="theme">Tema, personagem ou estilo</label>
+            <input id="theme" class="field" maxlength="80" placeholder="Ex.: futebol, leão, personagem favorita" required>
+            <div id="themeError" class="error"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="customNotes">Observações</label>
+            <textarea id="customNotes" class="field" maxlength="500" placeholder="Ex.: cores preferidas, posição do nome, idade, ocasião ou detalhes importantes."></textarea>
+          </div>
+
+          <div class="form-group upload">
+            <label for="artFile">Imagem ou referência</label>
+            <input id="artFile" type="file" accept="image/jpeg,image/png,image/webp" required>
+            <p><small>Pode enviar apenas a figura, personagem, fotografia ou referência. JPEG, PNG ou WebP · máximo 10 MB.</small></p>
+            <div id="fileName" class="file-name" aria-live="polite"></div>
+            <div id="fileError" class="error"></div>
+            <img id="artPreview" class="preview" hidden alt="Pré-visualização do ficheiro">
+            <button id="removeFile" class="btn btn-secondary file-remove" type="button" hidden>Remover imagem</button>
+          </div>
+
+          <label class="check">
+            <input id="rights" type="checkbox" required>
+            <span>Confirmo que tenho autorização para utilizar esta imagem e aceito que seja tratada para produzir a encomenda.</span>
+          </label>
+          <div id="rightsError" class="error"></div>
+
+          <button class="btn btn-primary add-cart-btn" type="submit">Guardar pedido</button>
+        </form>
+
+        <div class="product-accordions">
+          <details open><summary>Detalhes do produto</summary><p id="productDetails"></p></details>
+          <details><summary>Medidas</summary><p id="productSize"></p></details>
+          <details><summary>Produção e entrega</summary><p>Produto preparado por encomenda. Prazo, portes e forma de envio são confirmados consigo antes de avançar.</p></details>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section related-section">
+    <div class="container">
+      <div class="section-heading center">
+        <p class="kicker">Combinações úteis</p>
+        <h2>Junte outras peças ao pedido.</h2>
+      </div>
+      <div id="relatedProducts" class="products-grid related-grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+<div class="container footer-layout">
+<div class="footer-brand"><img src="assets/images/brand/logo-sublime-amour-transparente.png" alt="Sublime Amour by Ana"><p>Produtos personalizados criados em Portugal.</p></div>
+<div><h2>Loja</h2><a href="index.html#colecao">Regresso às aulas</a><a href="index.html#colecoes">Coleções</a><a href="index.html#personalizacao">Personalização</a></div>
+<div><h2>Ajuda</h2><a href="index.html#faq">Perguntas frequentes</a><a href="privacidade.html">Política de privacidade</a><a href="termos.html">Termos, trocas e devoluções</a></div>
+<div><h2>Contactos</h2><a href="mailto:geralsublimeamour@gmail.com">geralsublimeamour@gmail.com</a><span>Avenida Ruy Luis Gomes, 2650-127 Alfornelos, Amadora</span></div>
+<p class="legal-note">© 2026 Sublime Amour by Ana. <a class="mireva-credit" href="https://mirevadesign.com.br/" rel="noopener" target="_blank">Feito por Mireva</a>.</p>
+</div>
+</footer>
+
+<div id="menuDrawer" class="drawer" aria-hidden="true"><div class="drawer-backdrop" data-close></div><aside class="drawer-panel" aria-label="Menu"><button class="close" data-close aria-label="Fechar">×</button><nav><a href="index.html#colecao">Regresso às aulas</a><a href="index.html#colecoes">Coleções</a><a href="index.html#personalizacao">Personalização</a><a href="index.html#faq">Ajuda</a></nav></aside></div>
+<div id="cartDrawer" class="cart-drawer" aria-hidden="true"><div class="drawer-backdrop" data-close></div><aside class="drawer-panel cart-panel" aria-label="Carrinho"><button class="close" data-close aria-label="Fechar">×</button><h2>O seu carrinho</h2><div id="cartItems"></div><div class="cart-footer"><div class="total"><span>Subtotal</span><strong id="cartTotal">0,00 €</strong></div><p class="notice">Portes e prazos serão confirmados antes da produção.</p><a class="btn btn-secondary continue-btn" href="index.html#colecao" data-close>Continuar a comprar</a><button id="checkoutBtn" class="btn btn-primary" type="button">Checkout</button></div></aside></div>
+<div class="mobile-bar"><a href="index.html#colecao">Coleção</a><button type="button" data-open="#cartDrawer">Carrinho</button><a href="index.html#faq">Ajuda</a></div>
+<div id="cookieBanner" class="cookie"><strong>Privacidade</strong><p>Utilizamos apenas armazenamento essencial para o carrinho.</p><div class="cookie-actions"><button class="btn btn-primary" data-cookie="necessary">Aceitar</button><button class="btn btn-secondary" data-cookie="none">Recusar opcionais</button></div></div>
+</body>
+</html>

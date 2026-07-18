@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Painel da Ana | Sublime Amour</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/admin.css">
+  <script defer src="assets/js/admin.js"></script>
+</head>
+<body class="admin-body">
+  <main class="admin-shell">
+    <section class="admin-login" id="adminLogin">
+      <img src="assets/images/brand/logo-sublime-amour-transparente.png" alt="Sublime Amour by Ana">
+      <p class="kicker">Painel seguro</p>
+      <h1>Gestao da loja</h1>
+      <p>Entre com a senha administrativa para gerir produtos da loja.</p>
+      <form id="loginForm" class="admin-card">
+        <label for="adminPassword">Senha</label>
+        <input id="adminPassword" name="password" type="password" autocomplete="current-password" required>
+        <button class="btn btn-primary" type="submit">Entrar</button>
+        <p class="admin-message" id="loginMessage" role="alert"></p>
+      </form>
+    </section>
+
+    <section class="admin-panel" id="adminPanel" hidden>
+      <header class="admin-topbar">
+        <div>
+          <p class="kicker">Sublime Amour</p>
+          <h1>Painel da Ana</h1>
+        </div>
+        <div class="admin-actions">
+          <a class="btn btn-secondary" href="index.html">Ver site</a>
+          <button class="btn btn-secondary" id="refreshProducts" type="button">Atualizar</button>
+          <button class="btn btn-primary" id="logoutBtn" type="button">Sair</button>
+        </div>
+      </header>
+
+      <div class="admin-grid">
+        <section class="admin-card">
+          <div class="admin-card-title">
+            <div>
+              <p class="kicker">Catalogo</p>
+              <h2>Produtos</h2>
+            </div>
+            <span id="productCount">0</span>
+          </div>
+          <div class="admin-products" id="adminProducts"></div>
+        </section>
+
+        <section class="admin-card">
+          <div class="admin-card-title">
+            <div>
+              <p class="kicker">Editar</p>
+              <h2 id="formTitle">Adicionar produto</h2>
+            </div>
+            <button class="admin-link" id="newProductBtn" type="button">Novo</button>
+          </div>
+
+          <form id="productForm" class="admin-form">
+            <label>Slug
+              <input id="productSlug" name="slug" type="text" placeholder="exemplo-produto" required>
+            </label>
+            <label>Nome
+              <input id="productNameInput" name="name" type="text" required>
+            </label>
+            <label>Categoria
+              <input id="productCategory" name="category" type="text" required>
+            </label>
+            <label>Preco
+              <input id="productPriceInput" name="price" type="number" step="0.01" min="0" placeholder="Deixe vazio para consultar">
+            </label>
+            <label>Tamanho / descricao curta
+              <input id="productSize" name="size" type="text" required>
+            </label>
+            <label>Cores ou opcoes
+              <textarea id="productColors" name="colors" rows="3" placeholder="Uma por linha ou separadas por virgula" required></textarea>
+            </label>
+            <label>Imagens
+              <textarea id="productImages" name="images" rows="4" placeholder="ficheiro.webp, outro.webp" required></textarea>
+            </label>
+            <label>Anexar imagens
+              <input id="productImageFiles" name="images" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+            </label>
+            <button class="btn btn-secondary admin-upload-btn" id="uploadImagesBtn" type="button">Enviar imagens</button>
+            <div class="admin-checks">
+              <label><input id="productDirect" type="checkbox"> Venda direta</label>
+              <label><input id="productActive" type="checkbox" checked> Visivel no site</label>
+            </div>
+            <div class="admin-form-actions">
+              <button class="btn btn-primary" type="submit">Guardar produto</button>
+              <button class="btn btn-secondary" id="resetProductForm" type="button">Limpar</button>
+            </div>
+            <p class="admin-message" id="productMessage" role="alert"></p>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

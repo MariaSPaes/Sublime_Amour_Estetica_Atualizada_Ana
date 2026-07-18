@@ -1,0 +1,29 @@
+# Renomeação das imagens
+
+- `logocomfundorosa.png` → `assets/images/brand/logo-sublime-amour-fundo-rosa.png`
+- `logoSemFundo.png` → `assets/images/brand/logo-sublime-amour-transparente.png`
+- `WhatsApp Image 2026-07-10 at 09.03.23 (1).jpeg` → `assets/images/brand/manual-identidade-visual.jpeg`
+- `WhatsApp Image 2026-07-10 at 09.03.23 (2).jpeg` → `assets/images/brand/historia-sublime-amour.jpeg`
+- `WhatsApp Image 2026-07-10 at 09.03.23 (3).jpeg` → `assets/images/brand/paleta-de-cores.jpeg`
+- `WhatsApp Image 2026-07-10 at 09.03.23 (4).jpeg` → `assets/images/brand/tipografia-da-marca.jpeg`
+- `WhatsApp Image 2026-07-10 at 09.03.23.jpeg` → `assets/images/brand/logo-sublime-amour-quadrada.jpeg`
+- `WhatsApp Image 2026-07-12 at 15.50.49.jpeg` → `assets/images/products/guia-cores-mochilas.jpeg`
+- `WhatsApp Image 2026-07-12 at 15.52.08 (1).jpeg` → `assets/images/products/tabela-medidas-sweatshirt-crianca.jpeg`
+- `WhatsApp Image 2026-07-12 at 15.52.08 (2).jpeg` → `assets/images/products/tabela-medidas-sweatshirt-adulto.jpeg`
+- `WhatsApp Image 2026-07-12 at 15.52.08 (3).jpeg` → `assets/images/products/tabela-medidas-tshirt-body-bebe.jpeg`
+- `WhatsApp Image 2026-07-12 at 15.52.08 (4).jpeg` → `assets/images/products/tabela-medidas-bebe-mobile.jpeg`
+- `WhatsApp Image 2026-07-12 at 15.52.08 (5).jpeg` → `assets/images/products/tabela-medidas-tshirt-crianca-mobile.jpeg`
+- `WhatsApp Image 2026-07-12 at 15.52.08.jpeg` → `assets/images/products/tabela-medidas-tshirt-crianca.jpeg`
+- `WhatsApp Image 2026-07-13 at 23.52.45.jpeg` → `assets/images/products/mochila-pequena-rosa-roblox-ines.jpeg`
+- `WhatsApp Image 2026-07-13 at 23.52.46 (1).jpeg` → `assets/images/products/estojo-preto-roblox-ines.jpeg`
+- `WhatsApp Image 2026-07-13 at 23.52.46.jpeg` → `assets/images/products/estojo-preto-roblox-daniel.jpeg`
+- `WhatsApp Image 2026-07-13 at 23.52.47 (1).jpeg` → `assets/images/products/lancheira-preta-roblox-daniel.jpeg`
+- `WhatsApp Image 2026-07-13 at 23.52.47 (2).jpeg` → `assets/images/products/lancheira-azul-futebol-duarte.jpeg`
+- `WhatsApp Image 2026-07-13 at 23.52.47 (3).jpeg` → `assets/images/products/estojo-verde-leao-leandro.jpeg`
+- `WhatsApp Image 2026-07-13 at 23.52.47.jpeg` → `assets/images/products/lancheira-preta-roblox-ines.jpeg`
+- `WhatsApp Image 2026-07-13 at 23.52.48 (1).jpeg` → `assets/images/products/mochila-grande-preta-roblox-daniel.jpeg`
+- `WhatsApp Image 2026-07-13 at 23.52.48.jpeg` → `assets/images/products/mochila-grande-azul-futebol-duarte.jpeg`
+- `WhatsApp Image 2026-07-13 at 23.52.49 (1).jpeg` → `assets/images/products/garrafa-branca-leao-leandro.jpeg`
+- `WhatsApp Image 2026-07-13 at 23.52.49 (2).jpeg` → `assets/images/products/garrafa-branca-roblox-ines.jpeg`
+- `WhatsApp Image 2026-07-13 at 23.52.49 (3).jpeg` → `assets/images/products/mochila-pequena-verde-leao-leandro.jpeg`
+- `WhatsApp Image 2026-07-13 at 23.52.49.jpeg` → `assets/images/products/garrafa-branca-roblox-daniel.jpeg`
